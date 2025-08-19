@@ -1,0 +1,342 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>פוליסת השקעה - מידע מפורט ושלבי התקדמות</title>
+    <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.4.0/css/all.min.css">
+    <style>
+        body {
+            font-family: 'Arial', sans-serif;
+            line-height: 1.6;
+        }
+        .gradient-bg {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+        }
+        .card {
+            box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+            border-radius: 12px;
+        }
+        .icon-circle {
+            width: 40px;
+            height: 40px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        .pricing-card {
+            transition: all 0.3s ease;
+        }
+        .pricing-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 15px 35px rgba(0,0,0,0.15);
+        }
+        .step-number {
+            background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);
+            color: white;
+            width: 30px;
+            height: 30px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body class="bg-gray-50">
+    <div class="max-w-4xl mx-auto bg-white">
+        <!-- Header -->
+        <div class="gradient-bg text-white p-8 text-center">
+            <div class="icon-circle bg-white bg-opacity-20 mx-auto mb-4">
+                <i class="fas fa-chart-line text-2xl text-white"></i>
+            </div>
+            <h1 class="text-3xl font-bold mb-2">פוליסת השקעה אישית</h1>
+            <p class="text-lg opacity-90">מידע מפורט ושלבי התקדמות</p>
+        </div>
+
+        <div class="p-8">
+            <!-- About Section -->
+            <div class="mb-10">
+                <div class="flex items-center mb-6">
+                    <div class="icon-circle bg-blue-100 ml-3">
+                        <i class="fas fa-info-circle text-blue-600"></i>
+                    </div>
+                    <h2 class="text-2xl font-bold text-gray-800">אודות התכנית</h2>
+                </div>
+                <div class="card bg-gradient-to-l from-blue-50 to-indigo-50 p-6">
+                    <p class="text-lg text-gray-700 leading-relaxed">
+                        תכנית חיסכון והשקעה אישית שמציעה מגוון מסלולי השקעה ומתאימה לכולם! התכנית מאפשרת ליהנות מניהול השקעות מקצועי של 6 מנהלי השקעות באותה תכנית תוך שמירה על גמישות, נזילות ושקיפות מלאה.
+                    </p>
+                    <div class="mt-4 p-4 bg-white rounded-lg">
+                        <p class="text-gray-600">
+                            <i class="fas fa-user-tie text-blue-500 ml-2"></i>
+                            ליווי מקצועי שלי, לאורך כל הדרך, בזמינות מלאה, משלב פתיחת התוכנית דרך דיווחים, עדכונים, שינויים, מיסוי ושירות.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Benefits Section -->
+            <div class="mb-10">
+                <div class="flex items-center mb-6">
+                    <div class="icon-circle bg-green-100 ml-3">
+                        <i class="fas fa-star text-green-600"></i>
+                    </div>
+                    <h2 class="text-2xl font-bold text-gray-800">יתרונות התכנית</h2>
+                </div>
+                <div class="grid md:grid-cols-2 gap-4">
+                    <div class="card bg-white p-5 border-r-4 border-blue-500">
+                        <div class="flex items-start">
+                            <i class="fas fa-shield-alt text-blue-500 text-lg ml-3 mt-1"></i>
+                            <div>
+                                <h3 class="font-bold text-gray-800 mb-2">בפיקוח רשות שוק ההון</h3>
+                                <p class="text-gray-600 text-sm">התכנית מבית "הכשרה" בפיקוח רשות שוק ההון במשרד האוצר</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="card bg-white p-5 border-r-4 border-green-500">
+                        <div class="flex items-start">
+                            <i class="fas fa-eye text-green-500 text-lg ml-3 mt-1"></i>
+                            <div>
+                                <h3 class="font-bold text-gray-800 mb-2">שקיפות מלאה</h3>
+                                <p class="text-gray-600 text-sm">שקיפות מלאה של תשואות עבר והשוואת ביצועים</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="card bg-white p-5 border-r-4 border-purple-500">
+                        <div class="flex items-start">
+                            <i class="fas fa-mobile-alt text-purple-500 text-lg ml-3 mt-1"></i>
+                            <div>
+                                <h3 class="font-bold text-gray-800 mb-2">מעקב יומי</h3>
+                                <p class="text-gray-600 text-sm">מעקב יומי אחר ביצועי הפוליסה באפליקציה ייעודית ובאתר הכשרה</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="card bg-white p-5 border-r-4 border-yellow-500">
+                        <div class="flex items-start">
+                            <i class="fas fa-percentage text-yellow-500 text-lg ml-3 mt-1"></i>
+                            <div>
+                                <h3 class="font-bold text-gray-800 mb-2">דחיית מס מובנית</h3>
+                                <p class="text-gray-600 text-sm">תשלום המס על הרווח הריאלי ייגבה רק בעת פדיון ולא תוך כדי שינויים בתכנית</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="card bg-white p-5 border-r-4 border-red-500">
+                        <div class="flex items-start">
+                            <i class="fas fa-unlock text-red-500 text-lg ml-3 mt-1"></i>
+                            <div>
+                                <h3 class="font-bold text-gray-800 mb-2">גמישות מלאה</h3>
+                                <p class="text-gray-600 text-sm">ללא התחייבות וללא קנסות יציאה</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="card bg-white p-5 border-r-4 border-indigo-500">
+                        <div class="flex items-start">
+                            <i class="fas fa-coins text-indigo-500 text-lg ml-3 mt-1"></i>
+                            <div>
+                                <h3 class="font-bold text-gray-800 mb-2">ללא עלויות נוספות</h3>
+                                <p class="text-gray-600 text-sm">ללא עלויות בנקאיות וללא עלויות משיכה/הפקדה</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="card bg-white p-5 border-r-4 border-teal-500">
+                        <div class="flex items-start">
+                            <i class="fas fa-exchange-alt text-teal-500 text-lg ml-3 mt-1"></i>
+                            <div>
+                                <h3 class="font-bold text-gray-800 mb-2">שילוב מנהלי השקעות</h3>
+                                <p class="text-gray-600 text-sm">ניתן לשלב בין מספר מנהלי השקעות ובמגוון מסלולי השקעה</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="card bg-white p-5 border-r-4 border-pink-500">
+                        <div class="flex items-start">
+                            <i class="fas fa-edit text-pink-500 text-lg ml-3 mt-1"></i>
+                            <div>
+                                <h3 class="font-bold text-gray-800 mb-2">שינויים ללא עלות</h3>
+                                <p class="text-gray-600 text-sm">ניתן לשנות את הרכב הפוליסה ללא עלות וללא תשלום מס רווח הון</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="card bg-white p-5 border-r-4 border-orange-500">
+                        <div class="flex items-start">
+                            <i class="fas fa-calculator text-orange-500 text-lg ml-3 mt-1"></i>
+                            <div>
+                                <h3 class="font-bold text-gray-800 mb-2">דמי ניהול ידועים מראש</h3>
+                                <p class="text-gray-600 text-sm">בהתאם לסכום ההפקדה (ולא לפי רמת הסיכון)</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="card bg-white p-5 border-r-4 border-cyan-500">
+                        <div class="flex items-start">
+                            <i class="fas fa-hand-holding-usd text-cyan-500 text-lg ml-3 mt-1"></i>
+                            <div>
+                                <h3 class="font-bold text-gray-800 mb-2">פדיון גמיש</h3>
+                                <p class="text-gray-600 text-sm">פדיון בסכום חד פעמי או לשיעורין באמצעות האפליקציה</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="card bg-white p-5 border-r-4 border-gray-500">
+                        <div class="flex items-start">
+                            <i class="fas fa-piggy-bank text-gray-500 text-lg ml-3 mt-1"></i>
+                            <div>
+                                <h3 class="font-bold text-gray-800 mb-2">אפשרות הלוואה</h3>
+                                <p class="text-gray-600 text-sm">קיימת אפשרות לקבל הלוואה על חשבון הפוליסה בתנאים מצויינים</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="card bg-white p-5 border-r-4 border-emerald-500">
+                        <div class="flex items-start">
+                            <i class="fas fa-users text-emerald-500 text-lg ml-3 mt-1"></i>
+                            <div>
+                                <h3 class="font-bold text-gray-800 mb-2">קביעת מוטבים</h3>
+                                <p class="text-gray-600 text-sm">ניתן לקבוע מוטבים – בדומה לקופות גמל ובניגוד לניהול הכסף בבנק</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Pricing Section -->
+            <div class="mb-10">
+                <div class="flex items-center mb-6">
+                    <div class="icon-circle bg-yellow-100 ml-3">
+                        <i class="fas fa-tags text-yellow-600"></i>
+                    </div>
+                    <h2 class="text-2xl font-bold text-gray-800">מחירון דמי ניהול</h2>
+                </div>
+                <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-4">
+                    <div class="pricing-card card bg-gradient-to-b from-blue-50 to-blue-100 p-6 text-center">
+                        <div class="text-2xl font-bold text-blue-600 mb-2">1.05%</div>
+                        <div class="text-gray-700 font-medium">100-250</div>
+                        <div class="text-sm text-gray-500">אלפי ₪</div>
+                    </div>
+                    <div class="pricing-card card bg-gradient-to-b from-green-50 to-green-100 p-6 text-center">
+                        <div class="text-2xl font-bold text-green-600 mb-2">0.95%</div>
+                        <div class="text-gray-700 font-medium">250-500</div>
+                        <div class="text-sm text-gray-500">אלפי ₪</div>
+                    </div>
+                    <div class="pricing-card card bg-gradient-to-b from-purple-50 to-purple-100 p-6 text-center">
+                        <div class="text-2xl font-bold text-purple-600 mb-2">0.90%</div>
+                        <div class="text-gray-700 font-medium">500-1000</div>
+                        <div class="text-sm text-gray-500">אלפי ₪</div>
+                    </div>
+                    <div class="pricing-card card bg-gradient-to-b from-red-50 to-red-100 p-6 text-center">
+                        <div class="text-2xl font-bold text-red-600 mb-2">0.85%</div>
+                        <div class="text-gray-700 font-medium">1000+</div>
+                        <div class="text-sm text-gray-500">אלפי ₪</div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Interactive Graph Section -->
+            <div class="mb-10">
+                <div class="flex items-center mb-6">
+                    <div class="icon-circle bg-indigo-100 ml-3">
+                        <i class="fas fa-chart-bar text-indigo-600"></i>
+                    </div>
+                    <h2 class="text-2xl font-bold text-gray-800">מידע על התשואות</h2>
+                </div>
+                <div class="card bg-gradient-to-l from-indigo-50 to-purple-50 p-6">
+                    <p class="text-lg text-gray-700 mb-4">
+                        ביקשת מידע לגבי התשואות, אז הנה גרף אינטראקטיבי באתר הכשרה:
+                    </p>
+                    <div class="bg-white p-4 rounded-lg border-2 border-indigo-200">
+                        <a href="https://campaigns.hcsra.co.il/tsu_cal_drploy/" target="_blank" class="text-blue-600 hover:text-blue-800 font-medium text-lg flex items-center">
+                            <i class="fas fa-external-link-alt ml-2"></i>
+                            קישור לגרף אינטראקטיבי - התשואות
+                        </a>
+                        <p class="text-sm text-gray-600 mt-2">
+                            (יש לסמן את המסלולים + בתי השקעות + טווח זמן)
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Process Steps -->
+            <div class="mb-10">
+                <div class="flex items-center mb-6">
+                    <div class="icon-circle bg-rose-100 ml-3">
+                        <i class="fas fa-road text-rose-600"></i>
+                    </div>
+                    <h2 class="text-2xl font-bold text-gray-800">איך מתקדמים?</h2>
+                </div>
+                <div class="space-y-4">
+                    <div class="card bg-white p-6 flex items-start">
+                        <div class="step-number ml-4 flex-shrink-0">1</div>
+                        <div>
+                            <h3 class="font-bold text-gray-800 mb-2">אפיון צרכים ובחירת רמת סיכון</h3>
+                            <p class="text-gray-600">נבצע אפיון צרכים ונבחר רמת סיכון בהתאם ליעדים והמטרות שלך)</p>
+                        </div>
+                    </div>
+                    
+                    <div class="card bg-white p-6 flex items-start">
+                        <div class="step-number ml-4 flex-shrink-0">2</div>
+                        <div>
+                            <h3 class="font-bold text-gray-800 mb-2">בחירת תמהיל השקעה ומנהלים</h3>
+                            <p class="text-gray-600">נבחר את תמהיל ההשקעה ומנהלי ההשקעות שינהלו את הכסף עבורך</p>
+                        </div>
+                    </div>
+                    
+                    <div class="card bg-white p-6 flex items-start">
+                        <div class="step-number ml-4 flex-shrink-0">3</div>
+                        <div>
+                            <h3 class="font-bold text-gray-800 mb-2">הכנת טפסים</h3>
+                            <p class="text-gray-600">אכין את הטפסים לפתיחת התכנית</p>
+                        </div>
+                    </div>
+                    
+                    <div class="card bg-white p-6 flex items-start">
+                        <div class="step-number ml-4 flex-shrink-0">4</div>
+                        <div>
+                            <h3 class="font-bold text-gray-800 mb-2">הפקדת הכסף</h3>
+                            <p class="text-gray-600">תבצע הפקדה של הכסף לתכנית</p>
+                        </div>
+                    </div>
+                    
+                    <div class="card bg-white p-6 flex items-start">
+                        <div class="step-number ml-4 flex-shrink-0">5</div>
+                        <div>
+                            <h3 class="font-bold text-gray-800 mb-2">מעקב וקשר שוטף</h3>
+                            <p class="text-gray-600">נעקוב ונהיה בקשר שוטף</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Call to Action -->
+            <div class="card gradient-bg text-white p-8 text-center">
+                <h2 class="text-2xl font-bold mb-4">איך מתחילים?</h2>
+                <p class="text-lg mb-6 opacity-90">
+                    השלב הראשון שחשוב לבצע זה אפיון צרכים מדויק ובניית תמהיל התיק בהתאם למטרות שלך
+                </p>
+                <div class="inline-flex items-center bg-white bg-opacity-20 px-6 py-3 rounded-full">
+                    <i class="fas fa-phone text-white ml-2"></i>
+                    <span class="text-white font-medium">בואו נתחיל בתהליך!</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- Footer -->
+        <div class="bg-gray-100 p-6 text-center border-t">
+            <p class="text-gray-600">
+                <i class="fas fa-envelope text-gray-500 ml-2"></i>
+                roeir@ar-fo.co.il- רועי רומנו - תכנון פיננסי אישי - 052-8089808
+            </p>
+        </div>
+    </div>
+</body>
+</html>
